@@ -1,0 +1,49 @@
+<!DOCTYPE rkplugin >
+<document>
+	<!--
+		this code was generated using the rkwarddev package.
+	perhaps don't make changes here, but in the rkwarddev script instead!
+	-->
+	<code file="VisualizePathDiagram.js" />
+	<help file="VisualizePathDiagram.rkh" />
+	<!--
+		<dependencies>
+		</dependencies>
+	-->
+	<logic>
+		<!--
+			<convert id="!edit!" sources="!edit!" mode="equals" standard="!edit!" />
+		-->
+		<!--
+			<connect governor="!edit!.state" client="!edit!.enabled" />
+		-->
+	</logic>
+	<dialog label="SEM Path Diagram">
+		<row id="row_vSFMGSGSEL">
+			<varselector id="path_selector" />
+			<column id="clm_vSFMGSGSEL">
+				<varslot id="path_obj" label="Select Fitted Model (lavaan)" source="path_selector" classes="lavaan" required="true" />
+				<frame label="Graph Settings" id="frm_GrphSttn">
+					<dropdown id="path_what" label="Edge Labels">
+						<option label="Path Coefficients (est)" value="est" checked="true" />
+						<option label="Standardized (std)" value="std" />
+						<option label="Names (name)" value="name" />
+						<option label="None (path)" value="path" />
+					</dropdown>
+					<dropdown id="path_layout" label="Layout Style">
+						<option label="Tree (Hierarchical)" value="tree" checked="true" />
+						<option label="Circle" value="circle" />
+						<option label="Spring (Force Directed)" value="spring" />
+						<option label="Tree (Left-Right)" value="tree2" />
+					</dropdown>
+					<column id="clm_cSR1SI1FES">
+						<checkbox id="path_res" label="Show Residuals" value="1" checked="true" />
+						<checkbox id="path_int" label="Show Intercepts" value="1" />
+						<checkbox id="path_fade" label="Fade Edges by Strength" value="1" checked="true" />
+					</column>
+				</frame>
+				<preview label="Preview" id="prv_Preview" />
+			</column>
+		</row>
+	</dialog>
+</document>

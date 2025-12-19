@@ -1,0 +1,45 @@
+<!DOCTYPE rkhelp >
+<document>
+	<!--
+		this code was generated using the rkwarddev package.
+	perhaps don't make changes here, but in the rkwarddev script instead!
+	-->
+	<title>
+		Visualize Path Diagram
+	</title>
+	<summary>
+	</summary>
+	<usage>
+	</usage>
+	<!--
+		<section id="sct_EDITORDE" title="EDIT OR DELETE ME">
+			EDIT OR DELETE ME
+		</section>
+	-->
+	<settings>
+		<setting id="path_obj">
+		</setting>
+		<caption id="frm_GrphSttn" />
+		<setting id="path_what">
+		</setting>
+		<setting id="path_layout">
+		</setting>
+		<setting id="path_res">
+		</setting>
+		<setting id="path_int">
+		</setting>
+		<setting id="path_fade">
+		</setting>
+	</settings>
+	<!--
+		<related>
+			<ul>
+				<li>
+					<link href="rkward://rhelp/..." />
+				</li>
+			</ul>
+		</related>
+	-->
+	<technical>
+	</technical>
+</document>

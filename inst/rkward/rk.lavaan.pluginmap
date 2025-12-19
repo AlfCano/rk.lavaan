@@ -1,0 +1,97 @@
+<!DOCTYPE
+	rkpluginmap
+>
+<document
+	base_prefix=""
+	namespace="FitSEMModel"
+	id="FitSEMModel_rkward"
+	po_id="FitSEMModel_rkward"
+	priority="medium"
+>
+	<!--
+		this code was generated using the rkwarddev package.
+	perhaps don't make changes here, but in the rkwarddev script instead!
+	-->
+	<!--
+		<dependencies>
+		</dependencies>
+	-->
+	<about
+		name="rk.lavaan"
+		shortinfo="An RKWard plugin for Structural Equation Modeling (SEM) and Confirmatory Factor Analysis (CFA) using 'lavaan' and 'semPlot'."
+		longinfo="An RKWard plugin for Structural Equation Modeling (SEM) and Confirmatory Factor Analysis (CFA) using 'lavaan' and 'semPlot'."
+		version="0.0.1"
+		releasedate="2025-12-18"
+		url="https://github.com/AlfCano/rk.lavaan"
+		license="GPL (&gt;= 3)"
+	>
+		<author
+			given="Alfonso"
+			family="Cano"
+			email="alfonso.cano@correo.buap.mx"
+			role="aut, cre"
+		/>
+	</about>
+	<require
+		map="rkward::menu"
+	/>
+	<require
+		map="rkward::embedded"
+	/>
+	<components>
+		<component
+			id="cmp_FitSEMModelVisualzPthDgrm"
+			label="Visualize Path Diagram"
+			type="standard"
+			file="plugins/VisualizePathDiagram.xml"
+		>
+		</component>
+		<component
+			id="cmp_FitSEMModelFitSEMModel"
+			label="Fit SEM Model"
+			type="standard"
+			file="plugins/FitSEMModel.xml"
+		>
+		</component>
+	</components>
+	<hierarchy>
+		<menu
+			id="analysis"
+			label="Analysis"
+		>
+			<menu
+				id="StructuralEquationModelinglavaan"
+				label="Structural Equation Modeling (lavaan)"
+			>
+				<entry
+					component="cmp_FitSEMModelVisualzPthDgrm"
+				/>
+			</menu>
+		</menu>
+		<menu
+			id="analysis"
+			label="Analysis"
+		>
+			<menu
+				id="StructuralEquationModelinglavaan"
+				label="Structural Equation Modeling (lavaan)"
+			>
+				<entry
+					component="cmp_FitSEMModelFitSEMModel"
+				/>
+			</menu>
+		</menu>
+	</hierarchy>
+	<!--
+		<context
+			id="x11"
+		>
+		</context>
+	-->
+	<!--
+		<context
+			id="import"
+		>
+		</context>
+	-->
+</document>

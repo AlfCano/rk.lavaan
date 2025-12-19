@@ -1,0 +1,19 @@
+Package: rk.lavaan
+Type: Package
+Title: An RKWard plugin for Structural Equation Modeling (SEM) and
+        Confirmatory Factor Analysis (CFA) using 'lavaan' and
+        'semPlot'.
+Version: 0.0.1
+Date: 2025-12-18
+Author: Alfonso Cano
+Maintainer: Alfonso Cano <alfonso.cano@correo.buap.mx>
+Enhances: rkward
+Description: An RKWard plugin for Structural Equation Modeling (SEM)
+        and Confirmatory Factor Analysis (CFA) using 'lavaan' and
+        'semPlot'.
+License: GPL (>= 3)
+Encoding: UTF-8
+LazyLoad: yes
+URL: https://github.com/AlfCano/rk.lavaan
+Authors@R: person(given="Alfonso", family="Cano",
+        email="alfonso.cano@correo.buap.mx", role=c("aut", "cre"))

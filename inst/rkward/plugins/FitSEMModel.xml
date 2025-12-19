@@ -1,0 +1,67 @@
+<!DOCTYPE rkplugin >
+<document>
+	<!--
+		this code was generated using the rkwarddev package.
+	perhaps don't make changes here, but in the rkwarddev script instead!
+	-->
+	<code file="FitSEMModel.js" />
+	<help file="FitSEMModel.rkh" />
+	<!--
+		<dependencies>
+		</dependencies>
+	-->
+	<logic>
+		<!--
+			<convert id="!edit!" sources="!edit!" mode="equals" standard="!edit!" />
+		-->
+		<!--
+			<connect governor="!edit!.state" client="!edit!.enabled" />
+		-->
+	</logic>
+	<dialog label="Fit SEM/CFA Model">
+		<row id="row_vDLSLSMSU1">
+			<varselector id="mod_selector" />
+			<column id="clm_vDLSLSMSU1">
+				<varslot id="mod_df" label="Dataframe" source="mod_selector" classes="data.frame" required="true" />
+				<frame label="Lavaan Syntax" id="frm_LvnSyntx">
+					<input label="Model Syntax (Use ';' to separate formulas)" id="mod_syntax" initial="visual =~ x1 + x2 + x3; textual =~ x4 + x5 + x6; speed =~ x7 + x8 + x9" size="large" />
+				</frame>
+				<tabbook>
+					<tab label="Estimation" id="tab_Estimatn">
+						<column id="clm_rAFSEMSEMC">
+							<radio id="mod_func" label="Analysis Function">
+								<option label="SEM (Structural Equation Model)" value="sem" />
+								<option label="CFA (Confirmatory Factor Analysis)" value="cfa" checked="true" />
+								<option label="Growth (Growth Curve Model)" value="growth" />
+							</radio>
+							<dropdown id="mod_est" label="Estimator">
+								<option label="ML (Maximum Likelihood)" value="ML" checked="true" />
+								<option label="GLM (Generalized Least Squares)" value="GLS" />
+								<option label="WLS (Weighted Least Squares)" value="WLS" />
+								<option label="MLM (Robust Errors)" value="MLM" />
+								<option label="MLR (Robust Errors &amp; Test)" value="MLR" />
+							</dropdown>
+							<dropdown id="mod_miss" label="Missing Data Handling">
+								<option label="Listwise Deletion" value="listwise" checked="true" />
+								<option label="FIML (Full Information ML)" value="fiml" />
+							</dropdown>
+							<checkbox id="mod_std_lv" label="Standardize Latent Variables (std.lv = TRUE)" value="1" />
+						</column>
+					</tab>
+					<tab label="Output" id="tab_Output">
+						<column id="clm_fOOOOSFM1S">
+							<frame label="Output Options" id="frm_OtptOptn">
+								<checkbox id="sum_fit" label="Show Fit Measures" value="1" checked="true" />
+								<checkbox id="sum_std" label="Show Standardized Solutions" value="1" checked="true" />
+								<checkbox id="sum_r2" label="Show R-Squared" value="1" />
+								<checkbox id="sum_plot" label="Plot Path Diagram (semPlot)" value="1" />
+							</frame>
+							<saveobject label="Save Fit Object as" checkable="true" checked="true" initial="sem_fit" id="mod_save_obj" />
+							<preview label="Preview" id="prv_Preview" mode="output" />
+						</column>
+					</tab>
+				</tabbook>
+			</column>
+		</row>
+	</dialog>
+</document>

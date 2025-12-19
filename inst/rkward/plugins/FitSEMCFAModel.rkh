@@ -1,0 +1,56 @@
+<!DOCTYPE rkhelp >
+<document>
+	<!--
+		this code was generated using the rkwarddev package.
+	perhaps don't make changes here, but in the rkwarddev script instead!
+	-->
+	<title>
+		Fit SEM/CFA Model
+	</title>
+	<summary>
+	</summary>
+	<usage>
+	</usage>
+	<!--
+		<section id="sct_EDITORDE" title="EDIT OR DELETE ME">
+			EDIT OR DELETE ME
+		</section>
+	-->
+	<settings>
+		<setting id="mod_df">
+		</setting>
+		<caption id="frm_LvnSyntx" />
+		<setting id="mod_syntax">
+		</setting>
+		<caption id="tab_Estimatn" />
+		<setting id="mod_func">
+		</setting>
+		<setting id="mod_est">
+		</setting>
+		<setting id="mod_miss">
+		</setting>
+		<setting id="mod_std_lv">
+		</setting>
+		<caption id="tab_Output" />
+		<caption id="frm_OtptOptn" />
+		<setting id="sum_fit">
+		</setting>
+		<setting id="sum_std">
+		</setting>
+		<setting id="sum_r2">
+		</setting>
+		<setting id="mod_save_obj">
+		</setting>
+	</settings>
+	<!--
+		<related>
+			<ul>
+				<li>
+					<link href="rkward://rhelp/..." />
+				</li>
+			</ul>
+		</related>
+	-->
+	<technical>
+	</technical>
+</document>
